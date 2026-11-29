@@ -115,7 +115,7 @@ These are ideas supported by the patterns above. They should be tested (for exam
 
 The dashboard has 6 tabs: Overview, Churn Drivers, Reasons, Customer Segments, Geography, and Data & Notes. It has filters for contract, internet type, and age group, and every number and chart updates with them. Small groups (under 30 customers) are hidden in the charts.
 
-![Churn drivers](images/dashboard_drivers.png)
+![Churn drivers](Images/dashboard_drivers.png)
 
 ## 10. Repository structure
 
