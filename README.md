@@ -10,7 +10,7 @@ An end-to-end data analysis project: data cleaning, exploratory analysis, statis
 
 **Author:** Rosana Hossam | [LinkedIn](https://www.linkedin.com/in/rosana-hossam)
 
-![Dashboard overview](images/dashboard_overview.png)
+![Dashboard overview](Images/dashboard_overview.png)
 
 ---
 
